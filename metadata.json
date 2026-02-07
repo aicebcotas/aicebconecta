@@ -1,0 +1,7 @@
+{
+  "name": "AICEB CONECTA",
+  "description": "Plataforma oficial de busca de igrejas da Aliança das Igrejas Cristãs Evangélicas do Brasil (AICEB), permitindo encontrar comunidades por estado, região e cidade.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
